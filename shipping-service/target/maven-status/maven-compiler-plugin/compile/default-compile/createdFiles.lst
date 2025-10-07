@@ -1,0 +1,3 @@
+com\trex\shipping_service\dto\Order.class
+com\trex\shipping_service\consumer\ShippingConsumer.class
+com\trex\shipping_service\ShippingServiceApplication.class
